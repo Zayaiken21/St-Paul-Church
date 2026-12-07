@@ -2,21 +2,10 @@
   "channelId": "UCZ8zYO9to_8PzUWwQj6xRBg",
   "channelName": "Greater St. Paul",
   "channelUrl": "https://www.youtube.com/@GreaterStPaulHDIWC",
-  "fetchedAt": "2026-12-06T18:48:58.046505+00:00",
+  "fetchedAt": "2026-12-07T00:54:54.853891+00:00",
   "source": "public-channel-refresh",
   "archiveComplete": false,
   "videos": [
-    {
-      "id": "hVLCiEocMDg",
-      "title": "Greater St. Paul is live!",
-      "status": "live",
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "actualEnd": null,
-      "embeddable": true,
-      "listingDetail": "6 watching"
-    },
     {
       "id": "9ANihkeAVuI",
       "title": "GSP Sunday Service",
@@ -26,7 +15,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "20 Streamed 43\u00a0min ago"
+      "listingDetail": "29 Streamed 6h ago"
     },
     {
       "id": "DYubocRDyeA",
@@ -37,7 +26,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "89 Streamed 6d ago"
+      "listingDetail": "92 Streamed 7d ago"
     },
     {
       "id": "OcD3guqEFL8",
@@ -70,7 +59,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "103 Streamed 3w ago"
+      "listingDetail": "103 Streamed 4w ago"
     },
     {
       "id": "azJzksmwSc4",
@@ -136,7 +125,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "149 Streamed 2mo ago"
+      "listingDetail": "151 Streamed 2mo ago"
     },
     {
       "id": "xexVNixyppg",
@@ -246,7 +235,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "31 Streamed 2mo ago"
+      "listingDetail": "31 Streamed 3mo ago"
     },
     {
       "id": "39-DUrUq9ms",
@@ -257,7 +246,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "129 Streamed 2mo ago"
+      "listingDetail": "129 Streamed 3mo ago"
     },
     {
       "id": "jfpo2qLhons",
@@ -268,7 +257,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "226 Streamed 2mo ago"
+      "listingDetail": "226 Streamed 3mo ago"
     },
     {
       "id": "WcYUr4efFpY",
@@ -335,6 +324,17 @@
       "actualEnd": null,
       "embeddable": true,
       "listingDetail": "28 Streamed 3mo ago"
+    },
+    {
+      "id": "hVLCiEocMDg",
+      "title": "Greater St. Paul is live!",
+      "status": "unknown",
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "embeddable": true,
+      "listingDetail": "6 watching"
     },
     {
       "id": "z2ddeEfliMk",
