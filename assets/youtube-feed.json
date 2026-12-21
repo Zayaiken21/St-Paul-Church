@@ -2,21 +2,10 @@
   "channelId": "UCZ8zYO9to_8PzUWwQj6xRBg",
   "channelName": "Greater St. Paul",
   "channelUrl": "https://www.youtube.com/@GreaterStPaulHDIWC",
-  "fetchedAt": "2026-12-21T17:14:11.868731+00:00",
+  "fetchedAt": "2026-12-21T23:37:00.641725+00:00",
   "source": "public-channel-refresh",
   "archiveComplete": false,
   "videos": [
-    {
-      "id": "mRguymrZf-8",
-      "title": "Greater St. Paul is live!",
-      "status": "upcoming",
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "actualEnd": null,
-      "embeddable": true,
-      "listingDetail": "Scheduled for 12/20/26, 9:51\u202fAM"
-    },
     {
       "id": "ACtdwV-ZnJY",
       "title": "Greater St. Paul is live!",
@@ -26,7 +15,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "80 Streamed 16h ago"
+      "listingDetail": "97 Streamed 22h ago"
     },
     {
       "id": "sQ_Q1C6jc5U",
@@ -37,7 +26,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "43 Streamed 21h ago"
+      "listingDetail": "46 Streamed 1d ago"
     },
     {
       "id": "YBQT2Dm14e0",
@@ -48,7 +37,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "167 Streamed 7d ago"
+      "listingDetail": "168 Streamed 8d ago"
     },
     {
       "id": "hVLCiEocMDg",
@@ -324,6 +313,17 @@
       "actualEnd": null,
       "embeddable": true,
       "listingDetail": "129 Streamed 3mo ago"
+    },
+    {
+      "id": "mRguymrZf-8",
+      "title": "Greater St. Paul is live!",
+      "status": "unknown",
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "embeddable": true,
+      "listingDetail": "Scheduled for 12/20/26, 9:51\u202fAM"
     },
     {
       "id": "VnYosBWSO5M",
