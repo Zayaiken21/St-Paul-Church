@@ -2,7 +2,7 @@
   "channelId": "UCZ8zYO9to_8PzUWwQj6xRBg",
   "channelName": "Greater St. Paul",
   "channelUrl": "https://www.youtube.com/@GreaterStPaulHDIWC",
-  "fetchedAt": "2026-12-21T01:27:03.531788+00:00",
+  "fetchedAt": "2026-12-21T07:41:42.420480+00:00",
   "source": "public-channel-refresh",
   "archiveComplete": false,
   "videos": [
@@ -18,6 +18,28 @@
       "listingDetail": "Scheduled for 12/20/26, 9:51\u202fAM"
     },
     {
+      "id": "ACtdwV-ZnJY",
+      "title": "Greater St. Paul is live!",
+      "status": "completed",
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "embeddable": true,
+      "listingDetail": "59 Streamed 6h ago"
+    },
+    {
+      "id": "sQ_Q1C6jc5U",
+      "title": "Greater St. Paul is live!",
+      "status": "completed",
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "embeddable": true,
+      "listingDetail": "31 Streamed 11h ago"
+    },
+    {
       "id": "YBQT2Dm14e0",
       "title": "Greater St. Paul is live!",
       "status": "completed",
@@ -26,7 +48,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "161 Streamed 7d ago"
+      "listingDetail": "167 Streamed 7d ago"
     },
     {
       "id": "hVLCiEocMDg",
@@ -37,7 +59,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "55 Streamed 2w ago"
+      "listingDetail": "57 Streamed 2w ago"
     },
     {
       "id": "9ANihkeAVuI",
@@ -48,7 +70,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "70 Streamed 2w ago"
+      "listingDetail": "72 Streamed 2w ago"
     },
     {
       "id": "DYubocRDyeA",
@@ -59,7 +81,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "108 Streamed 3w ago"
+      "listingDetail": "109 Streamed 3w ago"
     },
     {
       "id": "OcD3guqEFL8",
@@ -70,7 +92,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "26 Streamed 3w ago"
+      "listingDetail": "28 Streamed 3w ago"
     },
     {
       "id": "mBU0yrC3zNM",
@@ -81,7 +103,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "223 Streamed 4w ago"
+      "listingDetail": "224 Streamed 4w ago"
     },
     {
       "id": "LYnWdjQ1TOU",
@@ -92,7 +114,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "104 Streamed 1mo ago"
+      "listingDetail": "105 Streamed 1mo ago"
     },
     {
       "id": "azJzksmwSc4",
@@ -125,7 +147,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "241 Streamed 2mo ago"
+      "listingDetail": "242 Streamed 2mo ago"
     },
     {
       "id": "Qg3aWqAQrA8",
@@ -136,7 +158,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "120 Streamed 2mo ago"
+      "listingDetail": "121 Streamed 2mo ago"
     },
     {
       "id": "vN-0LPKgAAk",
@@ -169,7 +191,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "479 Streamed 2mo ago"
+      "listingDetail": "480 Streamed 2mo ago"
     },
     {
       "id": "ThG85YcVa2k",
@@ -180,7 +202,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "119 Streamed 2mo ago"
+      "listingDetail": "121 Streamed 2mo ago"
     },
     {
       "id": "ZeeORtSa-W8",
@@ -290,7 +312,7 @@
       "actualStart": null,
       "actualEnd": null,
       "embeddable": true,
-      "listingDetail": "227 Streamed 3mo ago"
+      "listingDetail": "229 Streamed 3mo ago"
     },
     {
       "id": "WcYUr4efFpY",
@@ -324,17 +346,6 @@
       "actualEnd": null,
       "embeddable": true,
       "listingDetail": "122 Streamed 3mo ago"
-    },
-    {
-      "id": "sQ_Q1C6jc5U",
-      "title": "Greater St. Paul is live!",
-      "status": "unknown",
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "actualEnd": null,
-      "embeddable": true,
-      "listingDetail": "4 watching"
     },
     {
       "id": "zafli9s2HxQ",
